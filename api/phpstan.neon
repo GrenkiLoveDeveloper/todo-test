@@ -1,0 +1,21 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+    - vendor/nesbot/carbon/extension.neon
+
+parameters:
+    paths:
+        - app
+        - config
+        - database/seeders
+    treatPhpDocTypesAsCertain: false
+    scanFiles:
+        - _ide_helper.php
+    level: 9
+    inferPrivatePropertyTypeFromConstructor: true
+    ignoreErrors:
+        - '#Class PHP_CodeSniffer\\Standards\\.*\\Sniffs\\.* not found#'
+        - '#Call to an undefined method Illuminate\\Console\\Scheduling\\Event::#'
+        - '#Call to an undefined method (Illuminate\\Http\\Request|.*Request)::merge#'
+        - '#Call to an undefined method (Illuminate\\Http\\Request|.*Request)::(input|query)#'
+        - '#Call to an undefined method (Illuminate\\Http\\Request|.*Request)::(ip|user)#'
+

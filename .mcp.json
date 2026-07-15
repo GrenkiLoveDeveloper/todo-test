@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "laravel-boost": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "exec", "-i", "-u", "sammy",
+        "php-todo-list",
+        "php", "artisan", "boost:mcp"
+      ]
+    },
+    "vue-docs": {
+      "type": "streamable-http",
+      "url": "https://mcp.vue-mcp.org/mcp"
+    }
+  }
+}

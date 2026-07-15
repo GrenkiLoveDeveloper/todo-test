@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+*.blade.php diff=html
+*.css diff=css
+*.scss diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+*.vue diff=html
+*.vue linguist-language=Vue
+
+_ide_helper.php linguist-generated=true
+_ide_helper_models.php linguist-generated=true
+composer.lock linguist-generated=true
+package-lock.json linguist-generated=true

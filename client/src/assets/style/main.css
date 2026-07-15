@@ -1,0 +1,34 @@
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+000-5FF;
+  src:
+    local('Roboto'),
+    url('@/assets/fonts/Roboto/Roboto-Regular.woff2') format('woff2'),
+    url('@/assets/fonts/Roboto/Roboto-Regular.woff') format('woff');
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+html {
+  overflow-y: hidden;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  display: none !important;
+  -webkit-appearance: none !important;
+  margin: 0 !important;
+}
+
+.cursor-grab {
+  cursor: grab;
+}
+
+.cursor-grab:active {
+  cursor: grabbing;
+}
